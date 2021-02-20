@@ -21,6 +21,7 @@ If you want to build Tablitsa with clang *and* use the Skia Graphics backend (no
 1. Download Skia libraries according to the [iPlug2 instructions](https://github.com/iPlug2/iPlug2/tree/master/Dependencies/IGraphics).
 2. Open `IGraphicsLibraries.sln` in the `iPlug2/Dependencies/IGraphics` folder.
 3. For all projects in the solution:
+
     i. Change the compiler to Clang (may not be strictly necessary)
     ii. **Disable** Link-Time Code Generation
 4. Rebuild the solution.
