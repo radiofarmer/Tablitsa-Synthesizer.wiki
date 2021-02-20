@@ -23,5 +23,6 @@ If you want to build Tablitsa with clang *and* use the Skia Graphics backend (no
 3. For all projects in the solution:
 
     i. Change the compiler to Clang (may not be strictly necessary)
+
     ii. **Disable** Link-Time Code Generation
 4. Rebuild the solution.
