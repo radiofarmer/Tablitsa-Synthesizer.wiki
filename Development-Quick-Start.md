@@ -23,7 +23,7 @@ to:
 ## Building with Clang
 The Release versions of Tablitsa can be built with the Clang LLVM compiler (I use the MSVC LLVM extension), which is supposed to provide the best performance when using intrinsic functions via the `vectorclass` library. There are a few C-style casts in iPlug2 which throw errors during Clang compilation, and these are replaced by C++ static casts in my fork of iPlug2.
 
-If you want to build Tablitsa with clang *and* use the Skia Graphics backend (now the default), you will need to build the static libraries in a form recognizable by Clang, as by default the `.obj` files produced are only recognizable by the MSVC compiler. To produce Clang-readable `.obj` files, do the following:
+If you want to build Tablitsa with clang *and* use the Skia Graphics backend (now the default) in Visual Studio, you will need to build the static libraries in a form recognizable by Clang, as by default the `.obj` files produced are only recognizable by the MSVC compiler. To produce Clang-readable `.obj` files, do the following:
 1. Download Skia libraries according to the [iPlug2 instructions](https://github.com/iPlug2/iPlug2/tree/master/Dependencies/IGraphics).
 2. Open `IGraphicsLibraries.sln` in the `iPlug2/Dependencies/IGraphics` folder.
 3. For all projects in the solution:
